@@ -1,0 +1,44 @@
+{
+  "name": "designmd",
+  "version": "1.0.0",
+  "description": "Build pages from the real sections of sites you admire. DesignMD gives your agent their sections as pictures, with colors, fonts and motion, and checks the page you built.",
+  "author": {
+    "name": "DesignMD",
+    "url": "https://www.designmd.co"
+  },
+  "homepage": "https://www.designmd.co/mcp",
+  "repository": "https://github.com/The-DesignMD-Co/designmd-plugin",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "ui",
+    "frontend",
+    "landing-page",
+    "design-systems",
+    "motion",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./codex.mcp.json",
+  "interface": {
+    "displayName": "DesignMD",
+    "shortDescription": "Build pages from the real sections of sites you admire.",
+    "longDescription": "Build pages from the real sections of sites you admire. DesignMD gives your agent their sections as pictures, with colors, fonts and motion, and checks the page you built.",
+    "developerName": "DesignMD",
+    "category": "Design",
+    "capabilities": [
+      "Read"
+    ],
+    "websiteURL": "https://www.designmd.co/mcp",
+    "privacyPolicyURL": "https://www.designmd.co/privacy",
+    "termsOfServiceURL": "https://www.designmd.co/terms",
+    "defaultPrompt": [
+      "Use DesignMD. Build a landing page for my product like Linear.",
+      "Use DesignMD. Show me three pricing sections from real websites, with pictures. I pick one, then you build it.",
+      "Use DesignMD. Check my home page against Linear's design and fix what is off."
+    ],
+    "brandColor": "#0a0a0a",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

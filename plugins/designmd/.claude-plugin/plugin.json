@@ -1,0 +1,32 @@
+{
+  "name": "designmd",
+  "version": "1.0.0",
+  "description": "Build pages from the real sections of sites you admire. DesignMD gives your agent their sections as pictures, with colors, fonts and motion, and checks the page you built.",
+  "author": {
+    "name": "DesignMD",
+    "url": "https://www.designmd.co"
+  },
+  "homepage": "https://www.designmd.co/mcp",
+  "repository": "https://github.com/The-DesignMD-Co/designmd-plugin",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "ui",
+    "frontend",
+    "landing-page",
+    "design-systems",
+    "motion",
+    "mcp"
+  ],
+  "displayName": "DesignMD",
+  "privacyPolicyUrl": "https://www.designmd.co/privacy",
+  "userConfig": {
+    "license_key": {
+      "type": "string",
+      "title": "DesignMD license key",
+      "description": "Starts with dmd_. You find it on https://www.designmd.co/pro and in your welcome email.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

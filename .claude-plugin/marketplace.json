@@ -1,0 +1,27 @@
+{
+  "name": "designmd",
+  "owner": {
+    "name": "DesignMD",
+    "url": "https://www.designmd.co"
+  },
+  "metadata": {
+    "description": "DesignMD plugins."
+  },
+  "plugins": [
+    {
+      "name": "designmd",
+      "source": "./plugins/designmd",
+      "description": "Build pages from the real sections of sites you admire. DesignMD gives your agent their sections as pictures, with colors, fonts and motion, and checks the page you built.",
+      "category": "Design",
+      "tags": [
+        "design",
+        "ui",
+        "frontend",
+        "landing-page",
+        "design-systems",
+        "motion",
+        "mcp"
+      ]
+    }
+  ]
+}

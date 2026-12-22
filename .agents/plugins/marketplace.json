@@ -1,0 +1,20 @@
+{
+  "name": "designmd",
+  "interface": {
+    "displayName": "DesignMD"
+  },
+  "plugins": [
+    {
+      "name": "designmd",
+      "source": {
+        "source": "local",
+        "path": "./plugins/designmd"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    }
+  ]
+}
